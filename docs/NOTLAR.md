@@ -6,7 +6,7 @@
 - Kurulu: ui-ux-pro-max 2.15.0 (+ design, design-system, brand, slides, banner-design, ui-styling), karpathy-guidelines, superpowers'tan 4 skill (v7.0.2). Kaynak sürümleri `UPSTREAM.json`'da.
 - markitdown skill'i eklendi (PDF/Office → Markdown, token tasarrufu).
 - ui-ux-pro-max kaynakta da 2.15.0 (2026-11-07 kontrolü); `search.py` bu oturumda çalıştırılıp doğrulandı.
-- Anayasa: `docs/anayasa.md` = sürüm 2.7 (12. bölüm: Claude Code alışkanlıkları). claude.ai tercihlerine kullanıcı yapıştıracak; yapıştırılana kadar tercihler 2.6.
+- Anayasa: `docs/anayasa.md` = sürüm 2.8 (7. bölüme çözüm sırası + `shortcut:` yorumu, 8. bölüme küçük test kuralı; ponytail'den alındı). claude.ai tercihlerine kullanıcı yapıştıracak; yapıştırılana kadar tercihler 2.7.
 - Bulut ortamı kurulum betiği skill'leri her oturumda `~/.claude/` altına kopyalıyor.
 
 ## Kararlar
@@ -17,6 +17,8 @@
 - Kaynak güncellemesi: haftalık workflow yalnızca issue açar; güncellemeyi "skill'leri güncelle" denince Claude Code yapar (inceleme + `CLAUDE_SKILL_DIR` düzeltmesi + test).
 - Kendi yazdığımız skill'ler `UPSTREAM.json`'a girmez (izlenecek kaynak skill yok).
 - `kod-tarayici` alt ajanı Haiku ile, salt okunur.
+- ponytail (dietrichgebert/ponytail) kurulmadı: kuralları anayasa/karpathy ile örtüşüyor; hook'ları her oturum, alt ajan ve mesajda çalışıyor, varsayılan açık yerel kullanım kaydı tutuyor. Yalnızca 3 kural anayasaya alındı.
+- token-optimizer (hamzafarooq/token-optimizer) kurulmadı: `.claudeignore` iddiası resmî belgede doğrulanamadı, skill sabit yol/conda varsayıyor, lisans dosyası yok.
 
 ## Başarısız / alınmayan yöntemler
 
@@ -24,4 +26,4 @@
 
 ## Açık işler
 
-- (yok)
+- Ertelendi: `/notlar`, `/incele`, `/devir` komutlarını `.claude/commands/` altına ekle.
