@@ -37,6 +37,15 @@
       "version_file": ".claude-plugin/plugin.json",
       "version": "7.0.2",
       "commit": "22f0b463e7a5e579904dd6211a520321035526f7"
+    },
+    {
+      "repo": "vercel-labs/skills",
+      "skills": [
+        "find-skills"
+      ],
+      "track": "commit",
+      "path": "skills/find-skills",
+      "commit": "d466dd73a430742e69b57acca1e97a91f72bf5a3"
     }
   ]
 }

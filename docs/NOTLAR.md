@@ -4,6 +4,7 @@
 
 - Kişisel Claude Code skill koleksiyonu; skill'ler `.claude/skills/`, alt ajanlar `.claude/agents/` altında.
 - Kurulu: ui-ux-pro-max 2.15.0 (+ design, design-system, brand, slides, banner-design, ui-styling), karpathy-guidelines, superpowers'tan 4 skill (v7.0.2). Kaynak sürümleri `UPSTREAM.json`'da.
+- find-skills (vercel-labs/skills) eklendi; `npx skills` kullanım verisi `DISABLE_TELEMETRY=1` ile kapatılır.
 - markitdown skill'i eklendi (PDF/Office → Markdown, token tasarrufu).
 - ui-ux-pro-max kaynakta da 2.15.0 (2026-11-07 kontrolü); `search.py` bu oturumda çalıştırılıp doğrulandı.
 - Anayasa: `docs/anayasa.md` = sürüm 2.8 (7. bölüme çözüm sırası + `shortcut:` yorumu, 8. bölüme küçük test kuralı; ponytail'den alındı). claude.ai tercihlerine kullanıcı yapıştıracak; yapıştırılana kadar tercihler 2.7.
@@ -19,6 +20,7 @@
 - `kod-tarayici` alt ajanı Haiku ile, salt okunur.
 - ponytail (dietrichgebert/ponytail) kurulmadı: kuralları anayasa/karpathy ile örtüşüyor; hook'ları her oturum, alt ajan ve mesajda çalışıyor, varsayılan açık yerel kullanım kaydı tutuyor. Yalnızca 3 kural anayasaya alındı.
 - token-optimizer (hamzafarooq/token-optimizer) kurulmadı: `.claudeignore` iddiası resmî belgede doğrulanamadı, skill sabit yol/conda varsayıyor, lisans dosyası yok.
+- caveman kurulmadı (anayasa 9. bölümle örtüşüyor; tam paketi proxy + varsayılan açık telemetri). awesome-claude-skills toplu kurulmadı (Composio'ya bağımlı). rtk: yalnızca kullanıcının Windows bilgisayarında denenebilir, henüz kurulmadı.
 
 ## Başarısız / alınmayan yöntemler
 
