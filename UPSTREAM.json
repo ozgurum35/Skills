@@ -46,6 +46,24 @@
       "track": "commit",
       "path": "skills/find-skills",
       "commit": "d466dd73a430742e69b57acca1e97a91f72bf5a3"
+    },
+    {
+      "repo": "anthropics/skills",
+      "skills": [
+        "frontend-design"
+      ],
+      "track": "commit",
+      "path": "skills/frontend-design",
+      "commit": "41bbe19d1a1a7eaab5e7bb9050a417e5c6cffc8f"
+    },
+    {
+      "repo": "vercel-labs/agent-skills",
+      "skills": [
+        "web-design-guidelines"
+      ],
+      "track": "commit",
+      "path": "skills/web-design-guidelines",
+      "commit": "53b6e3ddf96b3fa83af97b1783ed805b582ad3a7"
     }
   ]
 }

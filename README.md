@@ -16,6 +16,8 @@ Kişisel Claude Code skill koleksiyonu. Skill'ler `.claude/skills/` altında dur
 | karpathy-guidelines | [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) @ `64723a4` | MIT (SKILL.md ve kaynak README'de belirtilmiş; kaynakta ayrı lisans dosyası yok) |
 | systematic-debugging, verification-before-completion, test-driven-development, receiving-code-review | [obra/superpowers](https://github.com/obra/superpowers) @ `22f0b46` (v7.0.2) — 15 skill'den seçilen 4'ü | MIT (`LICENSE-superpowers`) |
 | find-skills | [vercel-labs/skills](https://github.com/vercel-labs/skills) @ `d466dd7` | MIT (`LICENSE-vercel-skills`) |
+| frontend-design | [anthropics/skills](https://github.com/anthropics/skills) @ `41bbe19` | Apache 2.0 (`.claude/skills/frontend-design/LICENSE.txt`) |
+| web-design-guidelines | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) @ `53b6e3d` | MIT (kaynak README'de belirtilmiş; kaynakta ayrı lisans dosyası yok) |
 | markitdown | Kendi yazdığımız skill (claude.ai hesabındaki kopyadan taşındı); [microsoft/markitdown](https://github.com/microsoft/markitdown) aracını kullanır | Skill: bu repo. Araç: MIT, repoya kopyalanmadı, kullanımda `pip` ile kurulur |
 
 ## Kaynaktan yapılan değişiklikler
@@ -25,6 +27,8 @@ Kişisel Claude Code skill koleksiyonu. Skill'ler `.claude/skills/` altında dur
 - `find-skills/SKILL.md`: kullanım verisi gönderimini kapatma notu (`DISABLE_TELEMETRY=1`) eklendi.
 - superpowers: yalnızca 4 skill alındı; oturum başı hook'u ve `using-superpowers` alınmadı (her yanıttan önce skill çağırmayı zorunlu kılıyor, token maliyeti yüksek). `systematic-debugging/SKILL.md` içindeki `superpowers:` önekleri kaldırıldı.
 - `design`, `design-system`, `brand`, `ui-styling` SKILL.md: göreli `scripts/...` komut yolları `"${CLAUDE_SKILL_DIR}/scripts/..."` yapıldı (skill başka projede kullanılırken de çalışsın diye).
+
+- `frontend-design`, `web-design-guidelines`: kaynaktan değiştirilmeden alındı (betik yok, yalnız metin). `web-design-guidelines/references/command.md` SHA-256'sı SKILL.md'deki sabit değerle aynı (`d246b026…`).
 
 ## Dış bağlantı kuran betikler (bilgi)
 
