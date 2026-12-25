@@ -64,6 +64,41 @@
       "track": "commit",
       "path": "skills/web-design-guidelines",
       "commit": "53b6e3ddf96b3fa83af97b1783ed805b582ad3a7"
+    },
+    {
+      "repo": "fstarlike/safari-webkit-compatibility",
+      "skills": [
+        "safari-webkit-compatibility"
+      ],
+      "track": "version",
+      "version_file": ".claude-plugin/plugin.json",
+      "version": "2.0.0",
+      "commit": "6398fc477328ee5e159a95e57c94e7e2e5079333"
+    },
+    {
+      "repo": "addyosmani/web-quality-skills",
+      "skills": [
+        "web-quality-audit",
+        "accessibility",
+        "performance",
+        "core-web-vitals",
+        "best-practices",
+        "seo"
+      ],
+      "track": "version",
+      "version_file": ".claude-plugin/plugin.json",
+      "version": "2.0.0",
+      "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "skills": [
+        "unslop-anything"
+      ],
+      "track": "version",
+      "version_file": "package.json",
+      "version": "4.0.0",
+      "commit": "c4e489b4ecbde472c88236e1f27ed430acd78f0e"
     }
   ]
 }
