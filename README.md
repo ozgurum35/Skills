@@ -16,7 +16,12 @@ Kişisel Claude Code skill koleksiyonu. Skill'ler `.claude/skills/` altında dur
 | karpathy-guidelines | [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) @ `64723a4` | MIT (SKILL.md ve kaynak README'de belirtilmiş; kaynakta ayrı lisans dosyası yok) |
 | systematic-debugging, verification-before-completion, test-driven-development, receiving-code-review | [obra/superpowers](https://github.com/obra/superpowers) @ `22f0b46` (v7.0.2) — 15 skill'den seçilen 4'ü | MIT (`LICENSE-superpowers`) |
 | find-skills | [vercel-labs/skills](https://github.com/vercel-labs/skills) @ `d466dd7` | MIT (`LICENSE-vercel-skills`) |
+| frontend-design | [anthropics/skills](https://github.com/anthropics/skills) @ `41bbe19` | Apache 2.0 (`.claude/skills/frontend-design/LICENSE.txt`) |
+| web-design-guidelines | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) @ `53b6e3d` | MIT (kaynak README'de belirtilmiş; kaynakta ayrı lisans dosyası yok) |
 | markitdown | Kendi yazdığımız skill (claude.ai hesabındaki kopyadan taşındı); [microsoft/markitdown](https://github.com/microsoft/markitdown) aracını kullanır | Skill: bu repo. Araç: MIT, repoya kopyalanmadı, kullanımda `pip` ile kurulur |
+| safari-webkit-compatibility | [fstarlike/safari-webkit-compatibility](https://github.com/fstarlike/safari-webkit-compatibility) @ `6398fc4` (v2.0.0) | MIT (`LICENSE-safari-webkit`) |
+| web-quality-audit, accessibility, performance, core-web-vitals, best-practices, seo | [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills) @ `afa8da9` (v2.0) | MIT (`LICENSE-web-quality-skills`) |
+| unslop-anything | [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) @ `c4e489b` (v4.0.0) — yalnız skill klasörü | MIT (`LICENSE-unslop-anything`) |
 
 ## Kaynaktan yapılan değişiklikler
 
@@ -25,6 +30,10 @@ Kişisel Claude Code skill koleksiyonu. Skill'ler `.claude/skills/` altında dur
 - `find-skills/SKILL.md`: kullanım verisi gönderimini kapatma notu (`DISABLE_TELEMETRY=1`) eklendi.
 - superpowers: yalnızca 4 skill alındı; oturum başı hook'u ve `using-superpowers` alınmadı (her yanıttan önce skill çağırmayı zorunlu kılıyor, token maliyeti yüksek). `systematic-debugging/SKILL.md` içindeki `superpowers:` önekleri kaldırıldı.
 - `design`, `design-system`, `brand`, `ui-styling` SKILL.md: göreli `scripts/...` komut yolları `"${CLAUDE_SKILL_DIR}/scripts/..."` yapıldı (skill başka projede kullanılırken de çalışsın diye).
+
+- `frontend-design`, `web-design-guidelines`: kaynaktan değiştirilmeden alındı (betik yok, yalnız metin). `web-design-guidelines/references/command.md` SHA-256'sı SKILL.md'deki sabit değerle aynı (`d246b026…`).
+
+- `safari-webkit-compatibility`, `web-quality-*`, `unslop-anything` (25.12.2026): kaynaktan değiştirilmeden alındı. Eklenmeden önce betikleri ve talimatları okundu: ağ çağrısı, gizli bilgi okuma veya dışarı veri gönderme yok. Safari skill'inin `agents/safari-auditor.md` ajanı ile unslop'un CLI'si, Rust detektörü, araştırma betikleri ve hook kurucusu alınmadı.
 
 ## Dış bağlantı kuran betikler (bilgi)
 
@@ -60,3 +69,6 @@ Repo herkese açık. Claude Code bulut ortamı (Default) kurulum betiği, her ye
 git clone https://github.com/ozgurum35/Skills.git
 cp -r Skills/.claude/skills/* ~/.claude/skills/
 ```
+- `safari-webkit-compatibility/scripts/check_mdn_bcd.mjs`: Yerel `@mdn/browser-compat-data` paketi kuruluysa onu kullanır, yoksa içindeki listeyle çevrimdışı çalışır; ağa kendisi çıkmaz. SKILL.md isterse `npm install --no-save @mdn/browser-compat-data` önerir.
+- `web-quality-*`: Lighthouse / Chrome DevTools MCP ile ölçüm önerir (`npx lighthouse`, `npm install -g @axe-core/cli`); `web-quality-audit/scripts/analyze.sh` salt okunur, `jq` gerektirir.
+- `unslop-anything/scripts/record.js` ve rapor adımı, incelenen projede `.unslop-anything/` klasörü (ziyaret raporları, `wiring.json`) oluşturur; o projede commit'lenip commit'lenmeyeceğine karar verilmeli. SKILL.md, `npx unslop-anything hook` ile her düzenlemede çalışan bir hook kurulmasını önerebilir; kurulmadı, önerilirse kullanıcıya sorulmalı.
