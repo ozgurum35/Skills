@@ -18,6 +18,7 @@ Kişisel Claude Code skill koleksiyonu. Skill'ler `.claude/skills/` altında dur
 | find-skills | [vercel-labs/skills](https://github.com/vercel-labs/skills) @ `d466dd7` | MIT (`LICENSE-vercel-skills`) |
 | frontend-design | [anthropics/skills](https://github.com/anthropics/skills) @ `41bbe19` | Apache 2.0 (`.claude/skills/frontend-design/LICENSE.txt`) |
 | web-design-guidelines | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) @ `53b6e3d` | MIT (kaynak README'de belirtilmiş; kaynakta ayrı lisans dosyası yok) |
+| oturum-devri | Kendi yazdığımız skill (kullanıcının bilgisayarından taşındı) | bu repo |
 | markitdown | Kendi yazdığımız skill (claude.ai hesabındaki kopyadan taşındı); [microsoft/markitdown](https://github.com/microsoft/markitdown) aracını kullanır | Skill: bu repo. Araç: MIT, repoya kopyalanmadı, kullanımda `pip` ile kurulur |
 | safari-webkit-compatibility | [fstarlike/safari-webkit-compatibility](https://github.com/fstarlike/safari-webkit-compatibility) @ `6398fc4` (v2.0.0) | MIT (`LICENSE-safari-webkit`) |
 | web-quality-audit, accessibility, performance, core-web-vitals, best-practices, seo | [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills) @ `afa8da9` (v2.0) | MIT (`LICENSE-web-quality-skills`) |
